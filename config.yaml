@@ -1,0 +1,7 @@
+# test yaml (FAKE)
+github_token: "ghp_gfkJP6zKMp765dBoRYAv2JDEVmeee2PQixrL"
+gitlab_token: "glpat-WtgT7OusdT4Fx0ubXxLLv6Sn"
+google_api_key: "AIzaxOQ_6q3J4qKVgO-jIsNMvIWxQESPbV5DQ90"
+azure_sas: "sv=2021-10-04&ss=bfqt&srt=sco&sp=rwdlacupitfx&se=2030-12-31T23%3A59%3A59Z&st=2020-01-01T00%3A00%3A00Z&spr=https&sig=DqDTGAsM9ZgGLPdvOpPgtlA_yV0vDBFcSx-QoNoK"
+database_url: "postgres://user:9ATCfOObGXhO@localhost:5432/dbname"
+jwt_secret: "mQ1cShpOI6qq7qvl3S"
